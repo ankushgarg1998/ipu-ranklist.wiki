@@ -1,0 +1,1 @@
+IPU Ranklist uses the [Standard competition ranking ("1224" ranking)](https://en.wikipedia.org/wiki/Ranking#:~:text=also%20shown%20below.-,Standard%20competition%20ranking%20(%221224%22%20ranking),left%20in%20the%20ranking%20numbers.).
